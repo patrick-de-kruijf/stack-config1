@@ -1,0 +1,12 @@
+# stack-config1/prd/webapp.tfvars
+workload    = "shop"
+environment = "prd"
+location    = "westeurope"
+
+app_sku        = "P1v3"
+instance_count = 3
+
+tags = {
+  owner      = "team-a"
+  costcentre = "cc-4711"
+}
