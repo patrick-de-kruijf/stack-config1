@@ -13,19 +13,19 @@ permissions:
 jobs:
   dev:
     # One line pins the version of the platform pipeline. The same ref goes in stack_version.
-    uses: patrick-de-kruijf/stack-code/.github/workflows/deploy-stack.yaml@v1.3.0
+    uses: patrick-de-kruijf/stack-code/.github/workflows/deploy-stack.yaml@v1.3.1
     with:
       stack: webapp
       environment: dev
-      stack_version: v1.3.0
+      stack_version: v1.3.1
     secrets: inherit
 
   prd:
     needs: dev
     # One line pins the version of the platform pipeline. The same ref goes in stack_version.
-    uses: patrick-de-kruijf/stack-code/.github/workflows/deploy-stack.yaml@v1.3.0
+    uses: patrick-de-kruijf/stack-code/.github/workflows/deploy-stack.yaml@v1.3.1
     with:
       stack: webapp
       environment: prd
-      stack_version: v1.3.0
+      stack_version: v1.3.1
     secrets: inherit
